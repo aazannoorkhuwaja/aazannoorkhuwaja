@@ -1,24 +1,31 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Aazan Noor Khuwaja · Backend and systems engineering" width="100%">
+<img src="assets/banner.svg" alt="Aazan Noor Khuwaja. Backend and systems engineering." width="100%">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=52dbc9)](https://aazannoorkhuwaja.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=52dbc9)](https://www.linkedin.com/in/aazan-noor-khuwaja-70953927b/) [![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=90b9ff)](mailto:aazannoorkhuwaja@gmail.com) [![Résumé](https://img.shields.io/badge/Résumé-0d1117?style=for-the-badge&logo=readthedocs&logoColor=90b9ff)](./Aazan_noor_cv.pdf)
+<a href="https://aazannoorkhuwaja.github.io"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=58a6ff" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/aazan-noor-khuwaja-70953927b"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn"></a>
+<a href="mailto:aazannoorkhuwaja@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=bc8cff" alt="Email"></a>
 
 </div>
 
 ## About
 
-I’m a BS Computer Science student at FAST-NUCES Karachi, class of 2028, and Vice President of the GitHub Campus Club. I’m interested in backend and systems engineering. My projects have taken me from keeping a pharmacy’s inventory in sync with its bills to connecting a browser extension to a local Python process.
+I'm a CS student at FAST-NUCES Karachi, class of 2028. I’m interested in backend and systems engineering and serve as Vice President of the GitHub Campus Club.
 
-<img src="assets/terminal.svg" alt="My project stack: Python, PySide6 and SQLite for offline checkout, JavaScript and Python for browser downloads, asyncio and HTTP for networking." width="100%">
+I learn by building software people can try: an offline pharmacy checkout, a browser extension with a local Python host, and network applications.
 
-## What I’m building now
+<img src="assets/terminal.svg" alt="Terminal: whoami --focus. ML Systems, operating systems, deep learning from first principles. Running on Python, SQLite and JavaScript." width="100%">
 
-**[Pharma-Khaato](https://github.com/aazannoorkhuwaja/Pharma-Khaato)** · Python, PySide6, SQLite  
-I built an offline pharmacy checkout for billing, expiry-aware inventory, and customer credit. Version 2.5.1 is available for Windows and Ubuntu. Validation in a working pharmacy is pending. [See a practice sale](https://github.com/aazannoorkhuwaja/Pharma-Khaato/blob/main/docs/images/windows-practice-checkout.png) · [Get the release](https://github.com/aazannoorkhuwaja/Pharma-Khaato/releases/tag/v2.5.1)
+## What I'm building now
 
-**[Software Load Balancer](https://github.com/RED-Mushaf-Ali-Mir/Software-Load-Balancer-With-Health-Checks)** · Python asyncio, HTTP  
-Our team built a reverse proxy with three traffic distribution algorithms. My assignment covers backend test servers and benchmarking against HAProxy. Active health checks and benchmark results are pending.
+> [!NOTE]
+> Pharma-Khaato has a packaged release. Pharmacy validation and the load balancer benchmarks are still pending.
+
+**Pharma-Khaato** · Python, PySide6, SQLite  
+Offline checkout with transactional billing, expiry-aware stock and customer credit. Version 2.5.1 is available for Windows and Ubuntu. (https://github.com/aazannoorkhuwaja/Pharma-Khaato)
+
+**Software load balancer** · Python asyncio, HTTP, HAProxy  
+Our team built an HTTP reverse proxy with three traffic distribution algorithms. My assignment covers backend test servers and HAProxy benchmarking. (https://github.com/RED-Mushaf-Ali-Mir/Software-Load-Balancer-With-Health-Checks)
 
 ## Featured projects
 
@@ -34,32 +41,33 @@ Our team built three dashboards for students, supervisors, and administrators to
 **[Lost Signal: Escape Pluto](https://github.com/aazannoorkhuwaja/lost-signal-escape-pluto)** · Godot, GDScript, Android  
 Our Coder’s Cup ’26 team built a top-down adventure where a three-person crew searches Pluto for a lost transmission. [Watch the gameplay](https://github.com/aazannoorkhuwaja/lost-signal-escape-pluto/releases/download/pluto-campaign/LostSignal-demo.mp4)
 
+More on my [portfolio](https://aazannoorkhuwaja.github.io).
+
 ## Tools I use
 
-<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,sqlite,mysql,linux,git,github&theme=dark&perline=5" alt="C, C++, Python, Java, JavaScript, SQLite, MySQL, Linux, Git and GitHub">
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js&theme=dark" alt="C, C++, Python, Java and JavaScript"><br>
+  <img src="https://skillicons.dev/icons?i=sqlite,mysql,linux,git,github&theme=dark" alt="SQLite, MySQL, Linux, Git and GitHub">
+</p>
 
-I also use SQL, PySide6, Bash, and Jupyter.
+Also: SQL, PySide6, Bash and Jupyter.
 
 ## Learning
 
-- Backend APIs and web development
+- Backend APIs
+- Web development
 - Docker
 - [Data structures and algorithms](https://github.com/aazannoorkhuwaja/Data-Structures)
 
 ## Contributions
 
-[![My GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=aazannoorkhuwaja&bg_color=0d1117&color=c9d1d9&line=52dbc9&point=90b9ff&area=true&hide_border=true)](https://github.com/aazannoorkhuwaja?tab=overview)
-
-<details>
-<summary>Repository languages and contribution streak</summary>
-
-<img src="assets/github-overview.svg" alt="Repository overview and project languages" width="100%">
-<img src="https://readme-stats-fast.vercel.app/api/streak/?username=aazannoorkhuwaja&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
-
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg">
+  <img alt="Contribution graph animated as a snake" src="assets/github-snake.svg" width="100%">
+</picture>
 
 ## Get in touch
 
-I’m open to software engineering internships and research opportunities. Reach me by [email](mailto:aazannoorkhuwaja@gmail.com) or [LinkedIn](https://www.linkedin.com/in/aazan-noor-khuwaja-70953927b/). [Portfolio](https://aazannoorkhuwaja.github.io) · [Résumé](./Aazan_noor_cv.pdf) · [LeetCode](https://leetcode.com/u/aazannoorkhuwaja)
+I'm open to research and internship conversations. The fastest way is [email](mailto:aazannoorkhuwaja@gmail.com) or [LinkedIn](https://www.linkedin.com/in/aazan-noor-khuwaja-70953927b).
 
 <img src="assets/footer.svg" alt="" width="100%">
