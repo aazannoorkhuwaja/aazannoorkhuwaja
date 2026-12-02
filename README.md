@@ -32,13 +32,13 @@ Our team built an HTTP reverse proxy with three traffic distribution algorithms.
 **[Network Intrusion Detection](https://github.com/aazannoorkhuwaja/Network-Intrusion-Detection)** · Python, scikit-learn, Jupyter  
 I worked on data analysis, rule-based detection, and supervised models. On a course dataset of 6,000 connections, our team’s nearest-neighbor classifier achieved **95.58% test accuracy and 0.9563 F1**. The original dataset is unavailable in the repository.
 
-**[FlashYT](https://github.com/aazannoorkhuwaja/FlashYT)** · JavaScript, Python, yt-dlp  
-I connected a browser extension to a local Python host so users can choose a format and track downloads in Chrome, Edge, or Brave. [Watch the demo](https://github.com/aazannoorkhuwaja/FlashYT/blob/main/docs/images/flashyt_demo.gif)
+**[FlashYT](https://github.com/aazannoorkhuwaja/FlashYT)** + **[Download demo](https://github.com/aazannoorkhuwaja/FlashYT/blob/main/docs/images/flashyt_demo.gif)** · JavaScript, Python, yt-dlp  
+I connected a browser extension to a local Python host so users can choose a format and track downloads in Chrome, Edge, or Brave.
 
 **[FYP Management System](https://github.com/aazannoorkhuwaja/FYP-Management-System-SDA-Project)** · Java, Swing, MVC  
 Our team built three dashboards for students, supervisors, and administrators to manage final-year proposals and peer reviews.
 
-**[Lost Signal: Escape Pluto](https://github.com/aazannoorkhuwaja/lost-signal-escape-pluto)** · Godot, GDScript, Android  
+**Lost Signal: Escape Pluto** · Godot, GDScript, Android  
 Our Coder’s Cup ’26 team built a top-down adventure where a three-person crew searches Pluto for a lost transmission. [Watch the gameplay](https://github.com/aazannoorkhuwaja/lost-signal-escape-pluto/releases/download/pluto-campaign/LostSignal-demo.mp4)
 
 More on my [portfolio](https://aazannoorkhuwaja.github.io).
@@ -46,7 +46,7 @@ More on my [portfolio](https://aazannoorkhuwaja.github.io).
 ## Tools I use
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js&theme=dark" alt="C, C++, Python, Java and JavaScript"><br>
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,java,js&theme=dark" alt="C, C++, Python, Java and JavaScript"><br>
   <img src="https://skillicons.dev/icons?i=sqlite,mysql,linux,git,github&theme=dark" alt="SQLite, MySQL, Linux, Git and GitHub">
 </p>
 
