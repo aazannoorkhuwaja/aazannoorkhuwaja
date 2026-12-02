@@ -23,21 +23,42 @@ I'm a BS Computer Science student at FAST-NUCES Karachi (2028). I build practica
 
 ## Currently building
 
-**[Pharma-Khaato](https://github.com/aazannoorkhuwaja/Pharma-Khaato)** · Python, PySide6, SQLite  
-Built an **offline pharmacy checkout** where cashiers can bill a sale, track stock by expiry, and record customer credit. **v2.5.1 is packaged for Windows and Ubuntu.** Real pharmacy validation is pending. [Release](https://github.com/aazannoorkhuwaja/Pharma-Khaato/releases/tag/v2.5.1) · [Preview](https://github.com/aazannoorkhuwaja/Pharma-Khaato/blob/main/docs/images/windows-practice-checkout.png)
+### [Pharma-Khaato](https://github.com/aazannoorkhuwaja/Pharma-Khaato)
 
-**[Software Load Balancer](https://github.com/RED-Mushaf-Ali-Mir/Software-Load-Balancer-With-Health-Checks)** · Python asyncio, HTTP  
-Team-built HTTP reverse proxy supporting **3 traffic distribution algorithms**. My assigned work: backend test servers and HAProxy benchmarking; active health checks and benchmarks pending.
+`Python` · `PySide6` · `SQLite`
+
+Built an **offline pharmacy checkout** where cashiers can bill a sale, track stock by expiry, and record customer credit. **v2.5.1 is packaged for Windows and Ubuntu.** Real pharmacy validation is pending. [Release](https://github.com/aazannoorkhuwaja/Pharma-Khaato/releases/tag/v2.5.1)
+
+<a href="https://github.com/aazannoorkhuwaja/Pharma-Khaato/blob/main/docs/images/windows-practice-checkout.png"><img src="https://raw.githubusercontent.com/aazannoorkhuwaja/Pharma-Khaato/main/docs/images/windows-practice-checkout.png" width="620" alt="Practice sale in the Pharma-Khaato checkout on Windows"/></a>
+
+### [Software Load Balancer](https://github.com/RED-Mushaf-Ali-Mir/Software-Load-Balancer-With-Health-Checks)
+
+`Python asyncio` · `HTTP`
+
+Team-built HTTP reverse proxy supporting **3 traffic distribution algorithms**.
+
+**My assignment** · Backend test servers and HAProxy benchmarking. Active health checks and benchmarks are pending.
 
 ## Selected projects
 
-**[Network Intrusion Detection](https://github.com/aazannoorkhuwaja/Network-Intrusion-Detection)** · Python, scikit-learn  
-Our team’s KNN model achieved **95.58% test accuracy and 0.9563 F1** in a course project using 6,000 connection records. My work covered data analysis, rule-based detection and supervised models. Original dataset unavailable in repo.
+### [Network Intrusion Detection](https://github.com/aazannoorkhuwaja/Network-Intrusion-Detection)
 
-**[FlashYT](https://github.com/aazannoorkhuwaja/FlashYT)** · JavaScript, Python  
+`Python` · `scikit-learn`
+
+Our team’s KNN model achieved **95.58% test accuracy and 0.9563 F1** in a course project using 6,000 connection records.
+
+**My contribution** · Data analysis, rule-based detection and supervised models. Original dataset unavailable in repo.
+
+### [FlashYT](https://github.com/aazannoorkhuwaja/FlashYT)
+
+`JavaScript` · `Python`
+
 Users can **choose a format and track downloads in their browser**. I connected the extension to a local Python host for Chrome, Edge and Brave. [Demo](https://github.com/aazannoorkhuwaja/FlashYT/blob/main/docs/images/flashyt_demo.gif)
 
-**[FYP Management System](https://github.com/aazannoorkhuwaja/FYP-Management-System-SDA-Project)** · Java, Swing, MVC  
+### [FYP Management System](https://github.com/aazannoorkhuwaja/FYP-Management-System-SDA-Project)
+
+`Java` · `Swing` · `MVC`
+
 Team-built MVC application with **3 role-based dashboards** for students, supervisors and administrators, supporting proposals and peer reviews.
 
 ## Skills & learning
