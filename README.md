@@ -1,73 +1,17 @@
-<!-- Profile README — Aazan Noor Khuwaja -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0891b2&height=120&section=header" alt="Teal header"/>
-
-<div align="center">
-
 # Aazan Noor Khuwaja
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=600&size=24&duration=4500&pause=700&color=0891b2&center=true&width=650&lines=Computer+Science+Student+at+FAST;Building+Software+for+Real+Problems;Learning+Backend+and+Systems+Engineering" alt="Computer science student building practical software and learning backend and systems engineering"/>
+**I built a pharmacy checkout that can ring up a sale without internet.**
 
-<a href="https://aazannoorkhuwaja.github.io"><img src="https://img.shields.io/badge/Portfolio-0891b2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/aazan-noor-khuwaja-70953927b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:aazannoorkhuwaja@gmail.com"><img src="https://img.shields.io/badge/Email-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="./Aazan_noor_cv.pdf"><img src="https://img.shields.io/badge/Resume-0d1117?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
+CS at FAST-NUCES Karachi ’28 · Open to **software engineering internships**  
+Vice President, GitHub Campus Club · [Résumé](https://github.com/aazannoorkhuwaja/aazannoorkhuwaja/blob/main/Aazan_noor_cv.pdf) · [Portfolio](https://aazannoorkhuwaja.github.io) · [Email](mailto:aazannoorkhuwaja@gmail.com)
 
-</div>
+[![Practice sale in Pharma-Khaato, my offline pharmacy checkout](https://raw.githubusercontent.com/aazannoorkhuwaja/Pharma-Khaato/main/docs/images/windows-practice-checkout.png)](https://github.com/aazannoorkhuwaja/Pharma-Khaato)
 
-## About me
+| Project | What my work made possible |
+| --- | --- |
+| [Pharma-Khaato](https://github.com/aazannoorkhuwaja/Pharma-Khaato) | Cashiers can bill customers, track stock by expiry, and record credit offline. The release includes Windows and Ubuntu packages. [Windows + Ubuntu release](https://github.com/aazannoorkhuwaja/Pharma-Khaato/releases/tag/v2.5.1) |
+| [FlashYT](https://github.com/aazannoorkhuwaja/FlashYT) | Users can choose a format and follow downloads in their browser. I connected the JavaScript extension to the local Python host. [Watch it run](https://github.com/aazannoorkhuwaja/FlashYT/blob/main/docs/images/flashyt_demo.gif) |
+| [Intrusion detection](https://github.com/aazannoorkhuwaja/Network-Intrusion-Detection) | Analyzed network traffic and worked on supervised models. Our team’s KNN scored **0.9563 F1** on the course test split. |
+| [HTTP load balancer](https://github.com/RED-Mushaf-Ali-Mir/Software-Load-Balancer-With-Health-Checks) | Our team built a proxy with three traffic distribution algorithms. My assignment covers backend test servers and HAProxy benchmarking. Results are pending. |
 
-I'm a BS Computer Science student at FAST-NUCES Karachi (2028). I build practical software, from an offline pharmacy POS to browser tools and network applications, while developing my backend and systems engineering skills.
-
-**Vice President, GitHub Campus Club** · Open to software engineering internships and research opportunities.
-
-## Currently building
-
-**[Pharma-Khaato](https://github.com/aazannoorkhuwaja/Pharma-Khaato)** · Python, PySide6, SQLite  
-Built an offline pharmacy POS with transactional billing and expiry-aware inventory. **v2.5.1 packages for Windows and Ubuntu** are documented; real pharmacy validation is pending. [Release](https://github.com/aazannoorkhuwaja/Pharma-Khaato/releases/tag/v2.5.1) · [Preview](https://github.com/aazannoorkhuwaja/Pharma-Khaato/blob/main/docs/images/windows-practice-checkout.png)
-
-**[Software Load Balancer](https://github.com/RED-Mushaf-Ali-Mir/Software-Load-Balancer-With-Health-Checks)** · Python asyncio, HTTP  
-Team-built HTTP reverse proxy supporting **3 traffic distribution algorithms**. My assigned work: backend test servers and HAProxy benchmarking; active health checks and benchmarks pending.
-
-## Selected projects
-
-**[Network Intrusion Detection](https://github.com/aazannoorkhuwaja/Network-Intrusion-Detection)** · Python, scikit-learn  
-Achieved **95.58% test accuracy and 0.9563 F1** with KNN in a team course project using 6,000 connection records. My work covered data analysis, rule-based detection and supervised models. Original dataset unavailable in repo.
-
-**[FlashYT](https://github.com/aazannoorkhuwaja/FlashYT)** · JavaScript, Python  
-Integrated a browser extension with a local Python download host, with documented support for **Chrome, Edge and Brave**. [Demo](https://github.com/aazannoorkhuwaja/FlashYT/blob/main/docs/images/flashyt_demo.gif)
-
-**[FYP Management System](https://github.com/aazannoorkhuwaja/FYP-Management-System-SDA-Project)** · Java, Swing, MVC  
-Team-built MVC application with **3 role-based dashboards** for students, supervisors and administrators, supporting proposals and peer reviews.
-
-## Skills & learning
-
-<img src="https://skillicons.dev/icons?i=c,cpp,py,java,sqlite,mysql,linux,git,github&theme=dark" alt="C, C++, Python, Java, SQLite, MySQL, Linux, Git and GitHub"/>
-
-**Also:** SQL, PySide6, Bash, Jupyter.  
-**Learning:** Backend APIs, web development, Docker and [DSA](https://github.com/aazannoorkhuwaja/Data-Structures).
-
-## GitHub activity
-
-<p align="center">
-  <a href="https://github.com/aazannoorkhuwaja?tab=overview">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aazannoorkhuwaja&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=0891b2&amp;point=06b6d4&amp;area=true&amp;area_color=0891b2&amp;hide_border=true&amp;custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/aazannoorkhuwaja?tab=repositories"><img src="assets/github-overview.svg" width="100%" alt="GitHub repository overview and project languages"/></a>
-</p>
-
-<p align="center">
-  <img src="https://readme-stats-fast.vercel.app/api/streak/?username=aazannoorkhuwaja&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;stroke=06b6d4&amp;ring=0891b2&amp;fire=06b6d4&amp;currStreakLabel=06b6d4&amp;border_radius=10" alt="GitHub contribution streak"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/aazannoorkhuwaja?tab=overview">Contribution history</a> ·
-  <a href="https://github.com/aazannoorkhuwaja?tab=repositories">All repositories</a> ·
-  <a href="https://leetcode.com/u/aazannoorkhuwaja">LeetCode</a>
-</p>
-
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0891b2&height=120&section=footer" alt="Teal footer"/>
+More team projects · [Android adventure in Godot](https://github.com/aazannoorkhuwaja/lost-signal-escape-pluto) · [Final-year project management in Java](https://github.com/aazannoorkhuwaja/FYP-Management-System-SDA-Project)
